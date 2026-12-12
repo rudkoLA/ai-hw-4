@@ -1,0 +1,35 @@
+# Virtual environment
+.venv
+.venv/
+env/
+venv/
+
+# Environment secrets & credentials
+.env
+kaggle.json
+*kaggle*.json
+
+# Competition datasets & downloaded files
+data/
+dataset/
+*.zip
+*.tar.gz
+*.partial
+*.kaggle-partial
+
+# Model weights, caches, and run artifacts
+checkpoints/
+runs/
+hf_cache/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.DS_Store
